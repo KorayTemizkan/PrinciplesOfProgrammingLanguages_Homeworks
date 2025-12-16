@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "math.h": "c",
+        "time.h": "c",
+        "stdio.h": "c",
+        "terrestrialplanet.h": "c",
+        "human.h": "c",
+        "planet.h": "c",
+        "filereader.h": "c",
+        "icegiantplanet.h": "c",
+        "spaceship.h": "c",
+        "dwarfplanet.h": "c",
+        "my_time.h": "c",
+        "app.h": "c"
+    },
+    "makefile.configureOnOpen": false
+}
